@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+   <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -205,7 +205,7 @@
       z-index: 1000;
       cursor: pointer;
       transition: all 0.2s;
-      max-width: 340px;
+      max-width: 360px;
       width: auto;
       box-shadow: 0 8px 20px rgba(0,0,0,0.5);
       pointer-events: auto;
@@ -535,13 +535,20 @@
     }
   }
   
-  // --- GUEST LIST (exactly as provided) ---
+  // --- COMPLETE GUEST LIST (37 guests - original 32 + 5 new ones) ---
   const guestList = [
+    // Original 32 guests
     "Abongile", "Alu", "Aphiwe", "Aphile", "Asemahle", "Bonang", "Buhle", "Caitlin",
     "FiFi", "Izzy", "Jayne", "Kananelo", "Kanny", "Lisa", "Mimi", "Olwethu",
     "Osego", "Owami", "Owami (skeemcheezee)", "Pat", "Precise", "Puleng", "Refilwe",
     "Rorisang", "Sibongile", "Thandiwe", "Tumi", "Uminathi", "Unam", "Usive",
-    "Zoe", "Zoe (skeemcheezee)"
+    "Zoe", "Zoe (skeemcheezee)",
+    // NEW guests added
+    "Tshireletso with friends",
+    "Pretty Nano",
+    "Miss Ndlovu",
+    "Mbali",
+    "Sibalwe with friends"
   ];
   
   // --- show guest name from URL ---
@@ -577,7 +584,7 @@
             <a href="${waUrl}" target="_blank" class="wa-btn">📱 WhatsApp</a>
             <button class="copy-btn" data-link="${inviteLink}">📋 Copy link</button>
           </div>
-          <div class="small-link">${inviteLink.substring(0, 60)}…</div>
+          <div class="small-link">${inviteLink.substring(0, 65)}…</div>
         </div>
       `;
     });
